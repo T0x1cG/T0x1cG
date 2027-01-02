@@ -13,7 +13,8 @@ I like following a bug from a strange response to a working proof, reporting it 
 ## 🛠️ What I Do
 
 - **🐛 Vulnerability Research**: Finding and reporting security flaws in open-source projects.
-- **🚩 CTF Player**: Solving web, forensics, crypto and reversing challenges.
+- **🚩 CTF Player**: Focused on forensics challenges.
+- **🌱 Currently Learning**: Also interested in binary exploitation and reverse engineering (beginner).
 - **🧩 Challenge Author**: Author and organizer of AICA CTF 2026.
 - **📝 Sharing**: Publishing writeups and certification notes for other learners.
 
